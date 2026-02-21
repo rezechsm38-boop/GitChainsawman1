@@ -1,0 +1,15 @@
+body {
+  min-height: 100vh;
+  transition: 0.3s;
+}
+
+/* THEMES */
+body.dark {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+}
+
+body.light {
+  background: #f4f6f8;
+  color: #111;
+}
